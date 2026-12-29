@@ -9,6 +9,7 @@ Start in a **copy** of the target production folder. Run commands from that proj
 
 ## Choose the shortest safe path
 
+- **Live Blender session:** if [Scales Blender MCP](mcp/README.md) is connected, call `blender_status` and `scene_info` first. Confirm the open file is the intended working copy before changing it. Background Blender commands do not require MCP.
 - **Same edit, new wording, highlights or approved logo:** change the source of the affected layer, proof its states, regenerate the overlay sequence, encode and compare. Preserve filenames and reload the strips or reopen the live edit. Do not reassemble an existing delivery scene. Never regenerate reference crops over approved artwork.
 - **Flat buildings or poor contrast:** compare a wide view, a shell and two finished elevations before changing the grade. Fix surface scale, glazing, shadow separation and daylight first. A highlight is not a substitute for readable architecture. Rebuild the map for shader or light changes; an outline alone needs only the graphics pass.
 - **New buildings or plot plan:** adapt `sites.py` and `towers.py`, then rebuild the geometry package, scene, graphics and edit. Re-fit the camera if landmarks or the coordinate frame changed. Never run `build.py` over an artist's only `.blend`.

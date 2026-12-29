@@ -4,11 +4,13 @@ An agent skill for making editable aerial property films in Blender. It covers m
 
 ## Install
 
-From the root of a project, with access to this private repository:
+From the root of a project:
 
 ```sh
-gh repo clone NeelPoriya/real-estate-blender-visualization .github/skills/real-estate-blender-visualization
+git clone https://github.com/NeelPoriya/real-estate-blender-visualization.git .github/skills/real-estate-blender-visualization
 ```
+
+**Moving to another machine?** [Download the ZIP](https://github.com/NeelPoriya/real-estate-blender-visualization/archive/refs/heads/main.zip) and follow the [Blender MCP setup](mcp/README.md). The repo includes both the Blender add-on and its matching MCP server. Neither is required to use the skill or the site checker on its own.
 
 Example prompt: **Use the real-estate-blender-visualization skill to plan an aerial district tour from my reference reel and site register. Flag unverified parcel boundaries before modeling.**
 
